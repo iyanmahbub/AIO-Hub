@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T12:41:29.454Z",
+  "generatedAt": "2026-12-02T01:14:30.237Z",
   "sources": [
     "GitHub",
     "GitLab",
@@ -22,7 +22,7 @@
         "Markdown"
       ],
       "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "popularity": 558011,
+      "popularity": 566828,
       "source": "GitHub",
       "category": "developer",
       "score": 100
@@ -38,7 +38,7 @@
         "unicorns"
       ],
       "url": "https://github.com/sindresorhus/awesome",
-      "popularity": 528256,
+      "popularity": 546021,
       "source": "GitHub",
       "category": "design",
       "score": 100
@@ -63,34 +63,7 @@
         "Python"
       ],
       "url": "https://github.com/public-apis/public-apis",
-      "popularity": 494021,
-      "source": "GitHub",
-      "category": "developer",
-      "score": 100
-    },
-    {
-      "name": "freeCodeCamp/freeCodeCamp",
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "tags": [
-        "careers",
-        "certification",
-        "community",
-        "curriculum",
-        "d3",
-        "education",
-        "freecodecamp",
-        "javascript",
-        "learn-to-code",
-        "math",
-        "nodejs",
-        "nonprofits",
-        "programming",
-        "react",
-        "teachers",
-        "TypeScript"
-      ],
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "popularity": 458349,
+      "popularity": 502455,
       "source": "GitHub",
       "category": "developer",
       "score": 100
@@ -122,7 +95,34 @@
         "TypeScript"
       ],
       "url": "https://github.com/morluto/rea",
-      "popularity": 417124,
+      "popularity": 486105,
+      "source": "GitHub",
+      "category": "developer",
+      "score": 100
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tags": [
+        "careers",
+        "certification",
+        "community",
+        "curriculum",
+        "d3",
+        "education",
+        "freecodecamp",
+        "javascript",
+        "learn-to-code",
+        "math",
+        "nodejs",
+        "nonprofits",
+        "programming",
+        "react",
+        "teachers",
+        "TypeScript"
+      ],
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "popularity": 459825,
       "source": "GitHub",
       "category": "developer",
       "score": 100
@@ -139,7 +139,7 @@
         "Python"
       ],
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "popularity": 400649,
+      "popularity": 402962,
       "source": "GitHub",
       "category": "developer",
       "score": 100
@@ -158,7 +158,7 @@
         "TypeScript"
       ],
       "url": "https://github.com/openclaw/openclaw",
-      "popularity": 393611,
+      "popularity": 395524,
       "source": "GitHub",
       "category": "ai",
       "score": 100
@@ -183,7 +183,7 @@
         "Python"
       ],
       "url": "https://github.com/donnemartin/system-design-primer",
-      "popularity": 376394,
+      "popularity": 379972,
       "source": "GitHub",
       "category": "design",
       "score": 100
@@ -213,7 +213,7 @@
         "TypeScript"
       ],
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "popularity": 370921,
+      "popularity": 373169,
       "source": "GitHub",
       "category": "developer",
       "score": 100
@@ -236,7 +236,7 @@
         "study-plan"
       ],
       "url": "https://github.com/jwasham/coding-interview-university",
-      "popularity": 363645,
+      "popularity": 365290,
       "source": "GitHub",
       "category": "developer",
       "score": 100
@@ -255,7 +255,7 @@
         "selfhosted"
       ],
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "popularity": 332602,
+      "popularity": 342345,
       "source": "GitHub",
       "category": "privacy",
       "score": 100
@@ -273,9 +273,21 @@
         "Python"
       ],
       "url": "https://github.com/vinta/awesome-python",
-      "popularity": 331715,
+      "popularity": 338427,
       "source": "GitHub",
       "category": "developer",
+      "score": 100
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "tags": [
+        "Shell"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "popularity": 337183,
+      "source": "GitHub",
+      "category": "ai",
       "score": 100
     },
     {
@@ -293,21 +305,9 @@
         "Shell"
       ],
       "url": "https://github.com/obra/superpowers",
-      "popularity": 310348,
+      "popularity": 330598,
       "source": "GitHub",
       "category": "developer",
-      "score": 100
-    },
-    {
-      "name": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "tags": [
-        "Shell"
-      ],
-      "url": "https://github.com/mattpocock/skills",
-      "popularity": 308878,
-      "source": "GitHub",
-      "category": "ai",
       "score": 100
     },
     {
@@ -325,7 +325,7 @@
         "JavaScript"
       ],
       "url": "https://github.com/affaan-m/ECC",
-      "popularity": 294413,
+      "popularity": 314583,
       "source": "GitHub",
       "category": "ai",
       "score": 100
@@ -349,7 +349,7 @@
         "windows"
       ],
       "url": "https://gitlab.com/CalcProgrammer1/OpenRGB",
-      "popularity": 3505,
+      "popularity": 3523,
       "source": "GitLab",
       "category": "developer",
       "score": 100
@@ -370,41 +370,9 @@
         "voxel"
       ],
       "url": "https://gitlab.com/veloren/veloren",
-      "popularity": 2403,
+      "popularity": 2407,
       "source": "GitLab",
       "category": "media",
-      "score": 100
-    },
-    {
-      "name": "chalk",
-      "description": "Terminal string styling done right",
-      "tags": [
-        "color",
-        "colour",
-        "colors",
-        "terminal",
-        "console",
-        "cli",
-        "string",
-        "ansi",
-        "style",
-        "styles",
-        "tty",
-        "formatting",
-        "rgb",
-        "256",
-        "shell",
-        "xterm",
-        "log",
-        "logging",
-        "command-line",
-        "text",
-        "JavaScript"
-      ],
-      "url": "https://www.npmjs.com/package/chalk",
-      "popularity": 100000,
-      "source": "npm",
-      "category": "developer",
       "score": 100
     },
     {
@@ -434,26 +402,6 @@
         "JavaScript"
       ],
       "url": "https://www.npmjs.com/package/ansi-styles",
-      "popularity": 100000,
-      "source": "npm",
-      "category": "developer",
-      "score": 100
-    },
-    {
-      "name": "commander",
-      "description": "the complete solution for node.js command-line programs",
-      "tags": [
-        "commander",
-        "command",
-        "option",
-        "parser",
-        "cli",
-        "argument",
-        "args",
-        "argv",
-        "JavaScript"
-      ],
-      "url": "https://www.npmjs.com/package/commander",
       "popularity": 100000,
       "source": "npm",
       "category": "developer",
@@ -566,25 +514,6 @@
       "score": 100
     },
     {
-      "name": "cliui",
-      "description": "easily create complex multi-column command-line-interfaces",
-      "tags": [
-        "cli",
-        "command-line",
-        "layout",
-        "design",
-        "console",
-        "wrap",
-        "table",
-        "JavaScript"
-      ],
-      "url": "https://www.npmjs.com/package/cliui",
-      "popularity": 100000,
-      "source": "npm",
-      "category": "developer",
-      "score": 100
-    },
-    {
       "name": "wrap-ansi",
       "description": "Wordwrap a string with ANSI escape codes",
       "tags": [
@@ -622,27 +551,6 @@
       "score": 100
     },
     {
-      "name": "yargs-parser",
-      "description": "the mighty option parser used by yargs",
-      "tags": [
-        "argument",
-        "parser",
-        "yargs",
-        "command",
-        "cli",
-        "parsing",
-        "option",
-        "args",
-        "argument",
-        "JavaScript"
-      ],
-      "url": "https://www.npmjs.com/package/yargs-parser",
-      "popularity": 100000,
-      "source": "npm",
-      "category": "developer",
-      "score": 100
-    },
-    {
       "name": "yargs",
       "description": "yargs the modern, pirate-themed, successor to optimist.",
       "tags": [
@@ -656,6 +564,47 @@
         "JavaScript"
       ],
       "url": "https://www.npmjs.com/package/yargs",
+      "popularity": 100000,
+      "source": "npm",
+      "category": "developer",
+      "score": 100
+    },
+    {
+      "name": "argparse",
+      "description": "CLI arguments parser. Native port of python's argparse.",
+      "tags": [
+        "cli",
+        "parser",
+        "argparse",
+        "option",
+        "args",
+        "JavaScript"
+      ],
+      "url": "https://www.npmjs.com/package/argparse",
+      "popularity": 100000,
+      "source": "npm",
+      "category": "developer",
+      "score": 100
+    },
+    {
+      "name": "npm-run-path",
+      "description": "Get your PATH prepended with locally installed binaries",
+      "tags": [
+        "npm",
+        "run",
+        "path",
+        "package",
+        "bin",
+        "binary",
+        "binaries",
+        "script",
+        "cli",
+        "command-line",
+        "execute",
+        "executable",
+        "JavaScript"
+      ],
+      "url": "https://www.npmjs.com/package/npm-run-path",
       "popularity": 100000,
       "source": "npm",
       "category": "developer",
@@ -691,93 +640,150 @@
       "score": 100
     },
     {
-      "name": "argparse",
-      "description": "CLI arguments parser. Native port of python's argparse.",
-      "tags": [
-        "cli",
-        "parser",
-        "argparse",
-        "option",
-        "args",
-        "JavaScript"
-      ],
-      "url": "https://www.npmjs.com/package/argparse",
-      "popularity": 100000,
-      "source": "npm",
-      "category": "developer",
-      "score": 100
-    },
-    {
-      "name": "picocolors",
-      "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors",
-      "tags": [
-        "terminal",
-        "colors",
-        "formatting",
-        "cli",
-        "console",
-        "JavaScript"
-      ],
-      "url": "https://www.npmjs.com/package/picocolors",
-      "popularity": 100000,
-      "source": "npm",
-      "category": "developer",
-      "score": 100
-    },
-    {
-      "name": "ansi-escapes",
-      "description": "ANSI escape codes for manipulating the terminal",
+      "name": "kleur",
+      "description": "The fastest Node.js library for formatting terminal text with ANSI colors~!",
       "tags": [
         "ansi",
+        "cli",
+        "color",
+        "colors",
+        "console",
+        "terminal",
+        "JavaScript"
+      ],
+      "url": "https://www.npmjs.com/package/kleur",
+      "popularity": 100000,
+      "source": "npm",
+      "category": "developer",
+      "score": 100
+    },
+    {
+      "name": "commander",
+      "description": "the complete solution for node.js command-line programs",
+      "tags": [
+        "commander",
+        "command",
+        "option",
+        "parser",
+        "cli",
+        "argument",
+        "args",
+        "argv",
+        "JavaScript"
+      ],
+      "url": "https://www.npmjs.com/package/commander",
+      "popularity": 100000,
+      "source": "npm",
+      "category": "developer",
+      "score": 100
+    },
+    {
+      "name": "log-symbols",
+      "description": "Colored symbols for various log levels. Example: `✔︎ Success`",
+      "tags": [
+        "unicode",
+        "cli",
+        "cmd",
+        "command-line",
+        "characters",
+        "symbol",
+        "symbols",
+        "figure",
+        "figures",
+        "fallback",
+        "windows",
+        "log",
+        "logging",
+        "terminal",
+        "stdout",
+        "JavaScript"
+      ],
+      "url": "https://www.npmjs.com/package/log-symbols",
+      "popularity": 100000,
+      "source": "npm",
+      "category": "developer",
+      "score": 100
+    },
+    {
+      "name": "chalk",
+      "description": "Terminal string styling done right",
+      "tags": [
+        "color",
+        "colour",
+        "colors",
         "terminal",
         "console",
         "cli",
         "string",
+        "ansi",
+        "style",
+        "styles",
         "tty",
-        "escape",
-        "escapes",
         "formatting",
+        "rgb",
+        "256",
         "shell",
         "xterm",
         "log",
         "logging",
         "command-line",
         "text",
-        "vt100",
-        "sequence",
-        "control",
-        "code",
-        "codes",
-        "cursor",
-        "iterm",
-        "iterm2",
-        "clear",
-        "screen",
-        "erase",
-        "scrollback",
         "JavaScript"
       ],
-      "url": "https://www.npmjs.com/package/ansi-escapes",
+      "url": "https://www.npmjs.com/package/chalk",
       "popularity": 100000,
       "source": "npm",
       "category": "developer",
       "score": 100
     },
     {
-      "name": "rimraf",
-      "description": "A deep deletion module for node (like `rm -rf`)",
+      "name": "ora",
+      "description": "Elegant terminal spinner",
       "tags": [
-        "rm",
-        "rm -rf",
-        "rm -fr",
-        "remove",
-        "directory",
         "cli",
-        "rmdir",
-        "recursive",
+        "spinner",
+        "spinners",
+        "terminal",
+        "term",
+        "console",
+        "ascii",
+        "unicode",
+        "loading",
+        "indicator",
+        "progress",
+        "busy",
+        "wait",
+        "idle",
         "JavaScript"
       ],
-      "url": "https://www.npmjs.com/package/rimraf",
+      "url": "https://www.npmjs.com/package/ora",
+      "popularity": 100000,
+      "source": "npm",
+      "category": "developer",
+      "score": 100
+    },
+    {
+      "name": "cli-spinners",
+      "description": "Spinners for use in the terminal",
+      "tags": [
+        "cli",
+        "spinner",
+        "spinners",
+        "terminal",
+        "term",
+        "console",
+        "ascii",
+        "unicode",
+        "loading",
+        "indicator",
+        "progress",
+        "busy",
+        "wait",
+        "idle",
+        "json",
+        "JavaScript"
+      ],
+      "url": "https://www.npmjs.com/package/cli-spinners",
       "popularity": 100000,
       "source": "npm",
       "category": "developer",
@@ -791,7 +797,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/bitnami/kubectl",
-      "popularity": 5386688939,
+      "popularity": 5396138057,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -804,7 +810,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/docker",
-      "popularity": 3649206662,
+      "popularity": 3690839467,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -817,7 +823,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/moby/buildkit",
-      "popularity": 2213572049,
+      "popularity": 2621033474,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -830,7 +836,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/amazon/aws-cli",
-      "popularity": 1554882862,
+      "popularity": 1580709675,
       "source": "Docker Hub",
       "category": "developer",
       "score": 100
@@ -843,7 +849,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/otel/opentelemetry-collector-contrib",
-      "popularity": 1402435448,
+      "popularity": 1445300180,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -856,7 +862,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/docker/dockerfile",
-      "popularity": 992383617,
+      "popularity": 1100542076,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -869,7 +875,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/bash",
-      "popularity": 592085341,
+      "popularity": 595032893,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -882,7 +888,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/hashicorp/terraform",
-      "popularity": 499834541,
+      "popularity": 504054176,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -895,7 +901,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/amir20/dozzle",
-      "popularity": 359024519,
+      "popularity": 370634266,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -908,7 +914,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/apteno/alpine-jq",
-      "popularity": 316801041,
+      "popularity": 316868079,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -921,7 +927,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/locustio/locust",
-      "popularity": 285261094,
+      "popularity": 285402767,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -934,7 +940,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/buildpack-deps",
-      "popularity": 263442443,
+      "popularity": 266131554,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -947,7 +953,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/composer",
-      "popularity": 246446046,
+      "popularity": 257242753,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -960,7 +966,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/axllent/mailpit",
-      "popularity": 235547753,
+      "popularity": 254965103,
       "source": "Docker Hub",
       "category": "developer",
       "score": 100
@@ -973,7 +979,7 @@
         "self-hosted"
       ],
       "url": "https://hub.docker.com/r/prefecthq/prefect",
-      "popularity": 229271207,
+      "popularity": 232553361,
       "source": "Docker Hub",
       "category": "ai",
       "score": 100
@@ -990,7 +996,7 @@
         "vectorgraphics"
       ],
       "url": "https://gitlab.com/inkscape/inkscape",
-      "popularity": 4020,
+      "popularity": 4030,
       "source": "GitLab",
       "category": "developer",
       "score": 99
@@ -1009,7 +1015,7 @@
         "selfhosted"
       ],
       "url": "https://gitlab.com/NickBusey/HomelabOS",
-      "popularity": 1290,
+      "popularity": 1293,
       "source": "GitLab",
       "category": "ai",
       "score": 99
@@ -1024,10 +1030,10 @@
         "vue.js"
       ],
       "url": "https://gitlab.com/gitlab-org/gitlab",
-      "popularity": 6187,
+      "popularity": 6218,
       "source": "GitLab",
       "category": "developer",
-      "score": 95
+      "score": 96
     },
     {
       "name": "wireshark/wireshark",
@@ -1041,7 +1047,7 @@
         "wireshark"
       ],
       "url": "https://gitlab.com/wireshark/wireshark",
-      "popularity": 1665,
+      "popularity": 1677,
       "source": "GitLab",
       "category": "developer",
       "score": 95
@@ -1073,7 +1079,7 @@
         "infra-mgmt Managed"
       ],
       "url": "https://gitlab.com/gitlab-org/gitlab-foss",
-      "popularity": 7175,
+      "popularity": 7178,
       "source": "GitLab",
       "category": "developer",
       "score": 93
@@ -1088,7 +1094,7 @@
         "repository"
       ],
       "url": "https://gitlab.com/fdroid/fdroidclient",
-      "popularity": 2687,
+      "popularity": 2703,
       "source": "GitLab",
       "category": "developer",
       "score": 91
@@ -1118,7 +1124,7 @@
         "online database"
       ],
       "url": "https://gitlab.com/baserow/baserow",
-      "popularity": 2264,
+      "popularity": 2259,
       "source": "GitLab",
       "category": "developer",
       "score": 87
@@ -1161,7 +1167,7 @@
         "hacktoberfest"
       ],
       "url": "https://gitlab.com/gitlab-org/gitlab-runner",
-      "popularity": 2583,
+      "popularity": 2599,
       "source": "GitLab",
       "category": "developer",
       "score": 85
@@ -1174,7 +1180,7 @@
         "kotlin"
       ],
       "url": "https://gitlab.com/AuroraOSS/AuroraStore",
-      "popularity": 2280,
+      "popularity": 2309,
       "source": "GitLab",
       "category": "developer",
       "score": 84
